@@ -1,13 +1,14 @@
 # dsh-pocket-shell
 
-dsh-pocket 的安卓套壳（WebView 壳），包名 `com.dsh.pocket`。本仓库只放成品包，不放源码。
+dsh-pocket 的安卓套壳（WebView 壳）。本仓库只放成品包，不放源码。
 
 ## 下载
 
 到 Releases 取：`dsh-pocket-shell-6.7-public.apk`
 
-- 版本 6.7（versionCode 58），minSdk 23，targetSdk 35
-- sha256 `001e9ec90c8614a8ace74386eeb4fc2059653ccaf19cc13b3dac825726d63415`
+- 应用名「DSH Pocket 公开版」，包名 `com.dsh.pocket.pub`，版本 6.7-public（versionCode 58），minSdk 23，targetSdk 35
+- 可以和作者自用的内部版（`com.dsh.pocket`，6.7）装在同一个手机上：包名不同、签名不同，互不覆盖，数据各自独立
+- sha256 `9a677800f29bd4df42bf8259fa2358fe297a21862c8cf278475d8eed861e5af1`
 - 38,363,846 字节，已签名（v1+v2）
 
 ## 这是什么
@@ -28,4 +29,4 @@ dsh-pocket 的安卓套壳（WebView 壳），包名 `com.dsh.pocket`。本仓�
 | EasyTier 默认网络名 / 网络密码 | `dsh-pocket` / 空，要在设置里填自己的 |
 | 无线调试上报 token | `change-me-wifi-adb-token` |
 
-签名用的是为公开版新生成的密钥，和作者手机上那个包的签名不同，不能覆盖安装。
+公开版用的是自己的 applicationId `com.dsh.pocket.pub` 和为公开版新生成的签名密钥，所以能和内部版并存；它不能覆盖内部版，内部版也覆盖不了它。

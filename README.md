@@ -4,11 +4,11 @@ dsh-pocket 的安卓套壳（WebView 壳）。本仓库只放成品包，不放�
 
 ## 下载
 
-到 Releases 取：`dsh-pocket-shell-6.7-public.apk`
+到 Releases 取：`dsh-pocket-shell-6.7-public-r2.apk`
 
-- 应用名「DSH Pocket 公开版」，包名 `com.dsh.pocket.pub`，版本 6.7-public（versionCode 58），minSdk 23，targetSdk 35
+- 应用名「DSH Pocket 公开版」，包名 `com.dsh.pocket.pub`，版本 6.7-public-r2（versionCode 59），minSdk 23，targetSdk 35
 - 可以和作者自用的内部版（`com.dsh.pocket`，6.7）装在同一个手机上：包名不同、签名不同，互不覆盖，数据各自独立
-- sha256 `436734c5471177ed43d2ab7c29c5f43eeec557b9729b262d6c09846d73540543`
+- sha256 `6571010a7bb598880cd2b220a892de4b5c0dc26b9d5ab409e3995f8c150d5554`
 - 38,363,846 字节，已签名（v1+v2）
 
 ## 这是什么
@@ -21,12 +21,17 @@ dsh-pocket 的安卓套壳（WebView 壳）。本仓库只放成品包，不放�
 
 ## 公开版抹掉的东西
 
-这个包是脱敏重编的，和作者自用的 6.7 只差这几个默认值：
+这个包是脱敏重编的，和作者自用的 6.7 只差这些默认值：
 
 | 项 | 公开版 |
 |---|---|
 | 岸口令 `AN_SECRET` | 留空。点「打开岸」只提示，不会拼地址 |
-| EasyTier 默认网络名 / 网络密码 | `dsh-pocket` / 空，要在设置里填自己的 |
+| EasyTier 默认网络名 | `your-network-name`，换成自己的网络名 |
+| EasyTier 网络密码 | 留空，填自己的 |
+| EasyTier 初始节点 | 留空，填自己信任的节点 |
+| EasyTier 虚拟网段 | `10.77.88.0/24`，本机虚拟 IP 按安装自动分配，网关提示 `10.77.88.1` |
 | 无线调试上报 token | `change-me-wifi-adb-token` |
 
 公开版用的是自己的 applicationId `com.dsh.pocket.pub` 和为公开版新生成的签名密钥，所以能和内部版并存；它不能覆盖内部版，内部版也覆盖不了它。
+
+初版 `dsh-pocket-shell-6.7-public.apk`（6.7-public，versionCode 58）已撤下：它还留着内部版的默认初始节点，虚拟 IP 也是用和内部版同一套算法在同一网段里算的。现在提供的是 r2，上面两项都已改成公开版自己的中性默认值。

@@ -8,7 +8,7 @@ dsh-pocket 的安卓套壳（WebView 壳）。本仓库只放成品包，不放�
 
 - 应用名「DSH Pocket 公开版」，包名 `com.dsh.pocket.pub`，版本 6.7-public（versionCode 58），minSdk 23，targetSdk 35
 - 可以和作者自用的内部版（`com.dsh.pocket`，6.7）装在同一个手机上：包名不同、签名不同，互不覆盖，数据各自独立
-- sha256 `9a677800f29bd4df42bf8259fa2358fe297a21862c8cf278475d8eed861e5af1`
+- sha256 `436734c5471177ed43d2ab7c29c5f43eeec557b9729b262d6c09846d73540543`
 - 38,363,846 字节，已签名（v1+v2）
 
 ## 这是什么
